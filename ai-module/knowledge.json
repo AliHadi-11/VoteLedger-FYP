@@ -1,0 +1,200 @@
+[
+  {
+    "id": "register",
+    "queries": [
+      "How do I register create account sign up new voter",
+      "registration kaise karun account kese banay signup karna hai"
+    ],
+    "en": "Choose Register and enter your complete profile, father name, unique CNIC, birth date and consent. The default password-plus-device method verifies a saved browser key without a QR scan. Save recovery material. A complete adult profile can pass local screening without a CSV entry. Capacity is 300 voters.",
+    "ur": "Register kholein aur complete profile, father name, unique CNIC, birth date aur consent dein. Default password aur saved-device method mein QR scan zaroori nahi. Recovery material save karein. Adult declared profile ki local screening hoti hai; CSV list zaroori nahi. Maximum 300 voter accounts hain."
+  },
+  {
+    "id": "otp",
+    "queries": [
+      "OTP authenticator code not working expired time clock six digits",
+      "otp code nahi chal raha time ghalat authenticator setup qr scan"
+    ],
+    "en": "Scan the QR code with an authenticator or enter its secret manually. The six-digit code changes every 30 seconds and needs no internet. Keep the laptop and phone clocks correct. A used code cannot be reused; wait for the next one or use an unused recovery code.",
+    "ur": "Authenticator mein QR scan karein ya secret manually dalein. Chhe digits ka code har 30 seconds baad badalta hai aur internet nahi chahiye. Phone aur laptop ka waqt sahi rakhein. Used code dobara nahi chalega; naya code ya unused recovery code use karein."
+  },
+  {
+    "id": "recovery",
+    "queries": [
+      "forgot password lost phone recovery codes reset account voting key backup",
+      "password bhool gaya phone gum recovery code reset key kho gayi"
+    ],
+    "en": "Use Recover account with an unused recovery code. Voters also need their saved voting recovery key to preserve the same anonymous identity. Admins can reset their password using a recovery code. If all recovery material is lost, the app cannot reconstruct your private voting key.",
+    "ur": "Recover account mein unused recovery code dein. Voter ko apni saved voting recovery key bhi chahiye taa ke wahi anonymous identity rahe. Admin recovery code se password reset kar sakta hai. Sab recovery cheezein kho jayein to private voting key wapas nahi ban sakti."
+  },
+  {
+    "id": "approval",
+    "queries": [
+      "pending approval eligibility eligible voter roster csv import admin approve blocked",
+      "approval pending vote nahi de sakta ijazat eligible list csv import"
+    ],
+    "en": "Open signup checks declared details without a roster match. Join an open contest after account verification if its age, nationality, region and constituency rules match. A contest can require administrator document review. Fixed membership locks at opening; open membership accepts eligible new voters until its ceiling or closure.",
+    "ur": "Signup ke liye CSV match zaroori nahi. Account verification aur contest ki age, nationality, region aur constituency rules match hon to open contest join karein. Admin document review optional policy hai. Fixed group opening par lock hota hai; open group mein eligible new voters join kar sakte hain."
+  },
+  {
+    "id": "vote",
+    "queries": [
+      "how to cast vote select candidate ballot submit confirm",
+      "vote kaise doon candidate select ballot jama submit karna"
+    ],
+    "en": "Open Vote, choose an active election, and check eligibility and join if asked. Unlock your voting key with your password if needed. Choose one candidate, review your selection, then confirm. Keep the page open until Your vote has been recorded. appears.",
+    "ur": "Vote kholein, active election chunein aur zarurat par eligibility check karke join karein. Agar kaha jaye to password se voting key unlock karein. Ek candidate chunein, selection review karein aur confirm karein. Aap ka vote darj ho gaya hai ka paigham aane tak page khula rakhein."
+  },
+  {
+    "id": "duplicate",
+    "queries": [
+      "already voted duplicate second vote change vote edit cancel ballot",
+      "dobara vote pehle vote de chuka vote change badalna cancel"
+    ],
+    "en": "You can have one accepted vote per election. Your vote has been recorded. means you have finished voting in that election. Reload, sign-in and recovery with the same voting identity keep that status. A recorded vote cannot be changed or withdrawn.",
+    "ur": "Har election mein aap ka ek vote accept hota hai. Aap ka vote darj ho gaya hai ka matlab us election ki voting mukammal hai. Reload, sign-in aur usi voting identity se recovery par yeh status rehta hai. Darj vote badla ya wapas nahi liya ja sakta."
+  },
+  {
+    "id": "privacy",
+    "queries": [
+      "is my vote anonymous can administrator see who I voted identity secret privacy zkp",
+      "mera vote secret hai admin dekh sakta kis ko vote diya zkp identity chupana"
+    ],
+    "en": "The application does not store a voter-to-ballot link. A Semaphore proof shows eligibility without revealing which member voted. Ballots remain encrypted and administrators see combined results after closure. This single-laptop deployment does not protect against a hostile operating-system owner or traffic analysis.",
+    "ur": "Application voter aur ballot ka link store nahi karti. Semaphore proof eligibility dikhata hai magar yeh nahi batata ke kis member ne vote diya. Ballots encrypted hain aur admin ko closure ke baad combined results milte hain. Laptop ke hostile OS owner ya traffic analysis se mukammal hifazat ka dawa nahi hai."
+  },
+  {
+    "id": "results",
+    "queries": [
+      "when results published winner tie total votes election close turnout",
+      "result kab ayega winner kon jeeta barabar votes tie turnout"
+    ],
+    "en": "Candidate totals appear only after the election closes. During voting, administrators can see turnout. Candidates tied for the highest positive count remain joint winners. An election with no votes has no winner.",
+    "ur": "Candidate ke totals election band hone ke baad dikhte hain. Voting ke dauran admin turnout dekh sakta hai. Sab se zyada barabar votes walay joint winners hain. Zero votes hon to winner nahi hota."
+  },
+  {
+    "id": "passkey",
+    "queries": [
+      "passkey fingerprint face windows hello security key register login",
+      "passkey fingerprint ungli face windows hello login device"
+    ],
+    "en": "In Account, add a passkey after confirming your password. Use a device authenticator such as Windows Hello or a security key. Passkeys require localhost or a trusted HTTPS origin. Keep password, OTP and recovery codes as alternatives; availability depends on the device.",
+    "ur": "Account mein password confirm karke passkey add karein. Windows Hello ya security key use ho sakti hai. Passkey ke liye localhost ya trusted HTTPS chahiye. Password, OTP aur recovery codes bhi sambhal kar rakhein; support device par depend karta hai."
+  },
+  {
+    "id": "offline",
+    "queries": [
+      "does it need internet offline wifi cloud firebase installation start run",
+      "internet band offline wifi ke baghair cloud firebase start chalana"
+    ],
+    "en": "The complete package bundles runtimes, databases, fonts and proof files. Use START-VOTELEDGER-LAN.cmd for hotspot phones, and the printed laptop IPv4 link on each phone. Keep the hotspot and launcher active; mobile data can be off. START-VOTELEDGER.cmd serves laptop-only localhost access. Hotspot client isolation and device limits still apply.",
+    "ur": "Complete package mein runtimes, fonts aur proof files bundled hain. Phones ke liye START-VOTELEDGER-LAN.cmd chala kar printed laptop IPv4 link kholein. Hotspot aur launcher active rakhein; mobile data off ho sakta hai. START-VOTELEDGER.cmd sirf laptop localhost access deta hai. Hotspot ki isolation aur device limit check karein."
+  },
+  {
+    "id": "ledger",
+    "queries": [
+      "blockchain decentralization consensus nodes quorum integrity tampering hash chain",
+      "blockchain decentralized nodes quorum ledger hash ched char verify"
+    ],
+    "en": "Three separate local processes store and validate the ledger. Two signatures must exist to commit a block. The Ledger screen checks hashes, certificates and checkpoints. They share one laptop, so this is a replicated ledger, not three independent organizations.",
+    "ur": "Teen alag local processes ledger store aur validate karte hain. Block commit karne ke liye do signatures chahiye. Ledger screen hashes, certificates aur checkpoints check karti hai. Sab ek laptop par hain, is liye yeh replication ka nizaam hai, teen independent organizations nahi."
+  },
+  {
+    "id": "ai",
+    "queries": [
+      "fraud anomaly detection isolation forest kmeans suspicious flag false positive",
+      "fraud ai anomaly shak suspicious isolation forest kmeans ghalat alert"
+    ],
+    "en": "Isolation Forest and K-means analyse anonymous timing and activity features. Flags remain review signals, not proof of fraud, and do not delete or change votes. At least ten ballots remain needed for analysis. Some timing features remain supplied by the client and may be inaccurate.",
+    "ur": "Isolation Forest aur K-means anonymous timing aur activity ko analyse karte hain. Flag review ka signal hai, fraud ka saboot nahi; vote delete ya change nahi hota. Analysis ke liye kam az kam das ballots chahiye. Kuch timing client deta hai jo ghalat bhi ho sakti hai."
+  },
+  {
+    "id": "forecast",
+    "queries": [
+      "forecast prediction turnout estimate future voting peak hours",
+      "forecast prediction andaza turnout kitne vote peak waqt"
+    ],
+    "en": "The forecast projects turnout from observed voting pace and remaining time, capped by the electorate. Its interval is an approximate statistical estimate, not a guaranteed outcome or a prediction of candidate preference.",
+    "ur": "Forecast ab tak ki voting speed aur baqi waqt se turnout ka andaza lagata hai, eligible voters se zyada nahi. Range statistical andaza hai, guaranteed result ya candidate preference ki prediction nahi."
+  },
+  {
+    "id": "backup",
+    "queries": [
+      "backup restore database export save data lost recover installation",
+      "backup restore data save database wapas export file"
+    ],
+    "en": "Admins can export an encrypted backup using a separate backup password. Store the file and password safely. Restore is allowed only when no election is active and requires your admin password. The backup contains sensitive account and key material even though its file is encrypted.",
+    "ur": "Admin alag backup password ke saath encrypted backup export kar sakta hai. File aur password mehfooz rakhein. Restore sirf tab hota hai jab koi election active na ho, aur admin password chahiye. Backup mein sensitive account aur keys ka data hota hai."
+  },
+  {
+    "id": "ticket",
+    "queries": [
+      "support ticket help contact administrator issue reply problem",
+      "madad help ticket masla admin se rabta jawab support"
+    ],
+    "en": "Create a support ticket with a subject and description. Admins can reply and change its status in their Tickets screen. Replies generate local notifications. Do not include your password, OTP secret, recovery codes or voting key.",
+    "ur": "Subject aur detail ke saath support ticket banayein. Admin Tickets screen mein reply aur status change kar sakta hai. Reply par local notification aati hai. Password, OTP secret, recovery codes ya voting key ticket mein mat likhein."
+  },
+  {
+    "id": "election",
+    "queries": [
+      "create election candidates start end schedule automatic close edit delete",
+      "election banana candidate add start band schedule edit delete"
+    ],
+    "en": "Select local/global policy and general, MNA or MPA contest. Choose a 3–300 membership ceiling and 2–100 named candidates plus optional Other. Open enrollment can start empty and accept new eligible voters during voting. Fixed mode needs three ready members at opening. Rules and candidates then stay fixed.",
+    "ur": "Local/global aur general/MNA/MPA contest select karein. Membership ceiling 3–300 aur named candidates 2–100, optional Other ke saath hain. Open enrollment empty start ho kar baad mein eligible voters accept karta hai. Fixed mode opening par teen ready members chahta hai. Rules aur candidates phir fix rehte hain."
+  },
+  {
+    "id": "notification",
+    "queries": [
+      "notifications alerts unread bell local messages",
+      "notification alert bell ghanti unread paigham"
+    ],
+    "en": "The bell shows local account, election and support updates. Open Notifications to mark them read. These messages remain inside VoteLedger; the offline app does not send email, SMS or cloud push notifications.",
+    "ur": "Bell par account, election aur support updates aati hain. Notifications khol kar read mark karein. Yeh VoteLedger ke andar ke messages hain; offline app email, SMS ya cloud push nahi bhejti."
+  },
+  {
+    "id": "language",
+    "queries": [
+      "change language urdu english roman urdu switch translation",
+      "zuban badalna urdu english roman urdu language"
+    ],
+    "en": "Use the English/Urdu switch in the navigation. This support assistant can answer in English or Roman Urdu using its language selector. It retrieves VoteLedger help locally and is not a general-purpose language model.",
+    "ur": "Navigation mein English/Urdu switch use karein. Is support assistant ke selector se English ya Roman Urdu jawab le sakte hain. Yeh local VoteLedger help retrieve karta hai, general-purpose language model nahi."
+  },
+  {
+    "id": "scope",
+    "queries": [
+      "local global voting eligibility mna mpa",
+      "local global vote eligibility kia hai"
+    ],
+    "en": "Local contests match the declared or administrator-verified region. Global contests follow the saved policy. MNA/MPA also match Pakistani nationality and the relevant constituency. Each contest allows up to 300 memberships and 100 named candidates plus Other. No NADRA identity-verification connection exists.",
+    "ur": "Local contest region match karta hai, global contest saved policy follow karta hai. MNA/MPA mein Pakistani nationality aur relevant constituency match hoti hai. Maximum 300 memberships aur 100 named candidates plus Other hain. NADRA identity-verification connection mojood nahi."
+  },
+  {
+    "id": "qr",
+    "queries": [
+      "QR quick response code receipt scan",
+      "qr code kia karta hai"
+    ],
+    "en": "Quick Response codes contain a public election or receipt URL, without a vote choice or private key. In hotspot mode, use the laptop IPv4 address. Normal mobile device verification needs no QR scan. Laptop-only localhost links stay on that laptop; public internet access needs configured HTTPS.",
+    "ur": "QR code mein public election ya receipt ka URL hota hai; choice ya private key nahi. Hotspot mode mein laptop IPv4 link use karein. Default mobile device verification mein QR scan zaroori nahi. Localhost link usi laptop par aur public access configured HTTPS par chalta hai."
+  },
+  {
+    "id": "online",
+    "queries": [
+      "how to run online https voting",
+      "online voting setup kaise hoga"
+    ],
+    "en": "Use the LAN launcher and laptop hotspot link for connected phones, with or without mobile data. For public internet clients configure your exact HTTPS origin, certificate and reverse proxy, then use the online launcher. Every client connects to one installation. Separate offline laptops cannot merge elections.",
+    "ur": "Hotspot phones ke liye LAN launcher aur laptop link use karein; mobile data optional hai. Public internet clients ke liye exact HTTPS origin, certificate aur reverse proxy configure karke online launcher chalayein. Har client aik installation se connect hota hai. Alag offline laptops elections merge nahi kar sakte."
+  },
+  {
+    "id": "device",
+    "queries": [
+      "saved browser device key password verification mobile phone two factor same phone QR easy signup new browser recover",
+      "mobile pr qr scan mushkil device verification key same phone easy two factor signup browser naya recovery code"
+    ],
+    "en": "The default voter method checks your password and a signature from the saved encrypted browser device key. Signup proves the key automatically, without a QR scan. Keep the same browser and laptop address. A new browser needs your password and an unused recovery code. Clearing storage or changing the server address can require recovery. This software factor is not a hardware passkey.",
+    "ur": "Default voter method password aur saved encrypted browser key ka signature check karta hai. Signup par key khud verify hoti hai; QR scan nahi chahiye. Wahi browser aur laptop address rakhein. Naye browser ke liye password aur unused recovery code chahiye. Storage clear ya server address change karne par recovery lag sakti hai. Ye software factor hardware passkey nahi."
+  }
+]

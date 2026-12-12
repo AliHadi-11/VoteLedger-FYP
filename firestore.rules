@@ -1,0 +1,7 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Server SDK access is controlled by IAM, never by a browser client.
+    match /{document=**} { allow read, write: if false; }
+  }
+}
