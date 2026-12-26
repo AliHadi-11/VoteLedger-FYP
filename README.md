@@ -21,7 +21,7 @@ VoteLedger brings election setup, private ballot submission, receipt verificatio
 
 ## Quick start
 
-Clone the repository from an account with access. For source development, use **Linux or WSL2** with Git, Node.js 24, and Python 3.12 with `venv` available. The package declares Node.js 22 as its minimum, but Node.js 24 is the verified version. The initial install needs internet access.
+Clone the repository. For source development, use **Linux or WSL2** with Git, Node.js 24, and Python 3.12 with `venv` available. The package declares Node.js 22 as its minimum, but Node.js 24 is the verified version. The initial install needs internet access.
 
 ```bash
 git clone https://github.com/AliHadi-11/VoteLedger-FYP.git
@@ -52,7 +52,7 @@ The smoke check starts the site, API, analytics service, and ledger replicas wit
 | --- | --- |
 | Linux / Windows with WSL2 | Follow the source setup above. Verified on Linux with Node.js 24 and Python 3.12. |
 | Native Windows | The portable Windows release is separate. This repo does not include its bundled runtimes or office data. |
-| Codex Cloud | Use the private `VoteLedger-FYP` environment. GitHub hosts the code, so development does not require the office PC to stay on. |
+| Codex Cloud | Connect the `VoteLedger-FYP` GitHub repository to your own Codex Cloud environment. GitHub hosts the code, so development does not require the office PC to stay on. |
 | Mobile browser | The web interface adapts to a phone-sized viewport. A phone needs a reachable running instance; its own `localhost` cannot open the app on your laptop. A public demo is not configured. |
 
 ## Project layout
@@ -65,3 +65,7 @@ The smoke check starts the site, API, analytics service, and ledger replicas wit
 | `scripts/cloud/` | Dependency setup and isolated runtime smoke check |
 
 **Data and deployment:** GitHub syncs source code only. Keep ballots, settings, keys, accounts, and backups out of Git. Cloud task storage is temporary and is not a backup. Use synthetic data for demos and leave Firestore disabled unless you have a separate, approved test environment.
+
+## Contribute
+
+Bug reports, focused pull requests, accessibility improvements, translations and tests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for the safe workflow and suggested starter tasks. Maintainers review changes before merging. Use synthetic data only; do not share real voter information or credentials.
